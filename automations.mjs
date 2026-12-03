@@ -76,14 +76,14 @@ let modules = [
     },
     {
         folder: 'midi',
-        manifest: 'https://tposney.gitlab.io/midi-qol/v13/module.json',
+        manifest: 'https://github.com/tposney/midi-qol/releases/download/latest-v13/module.json',
         ignored: [],
         monster: [],
         extraPath: '/midi-qol'
     },
     {
         folder: 'midi14',
-        manifest: 'https://tposney.gitlab.io/midi-qol/dnd6/module.json',
+        manifest: 'https://github.com/tposney/midi-qol/releases/download/latest-dnd6/module.json',
         ignored: ['activeeffects'],
         monster: [],
         extraPath: '/midi-qol'
